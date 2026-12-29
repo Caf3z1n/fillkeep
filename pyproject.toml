@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fillkeep"
+version = "0.1.0"
+description = "Which GrowPatch inpaint fills can be kept? A check with a thin plate and VC3D's own support flags"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "scipy>=1.10", "tifffile>=2023.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+fillkeep = "fillkeep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

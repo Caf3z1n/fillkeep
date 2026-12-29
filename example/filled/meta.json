@@ -1,0 +1,48 @@
+{
+ "area_cm2": 0.024447404154284584,
+ "area_vx2": 2444740.4154284582,
+ "bbox": [
+  [
+   100.107421875,
+   100.699462890625,
+   100.911376953125
+  ],
+  [
+   1694.49853515625,
+   585.354248046875,
+   1717.2255859375
+  ]
+ ],
+ "elapsed_time_s": 8.258454129,
+ "format": "tifxyz",
+ "inpaint_support": {
+  "filled_cells": 425,
+  "status": "scored",
+  "supported_cells": 63,
+  "supported_dist_vx": 1.0,
+  "unsupported_cells": 148,
+  "weak_cells": 214,
+  "weak_dist_vx": 4.0
+ },
+ "max_gen": 0,
+ "scale": [
+  0.05000000074505806,
+  0.05000000074505806
+ ],
+ "seed_surface_id": "8e619c6e-86a0-4b5b-9a7f-6ed3c3c06db2",
+ "source": "vc_grow_seg_from_seed",
+ "stop_reason": "roi_inpaint",
+ "target_volume": "box",
+ "type": "seg",
+ "uuid": "aa03948a-d61c-44a7-88ad-09f6c64d4ea9",
+ "vc_gsfs_mode": "resume",
+ "vc_gsfs_params": {
+  "generations": 0,
+  "inpaint": true,
+  "min_area_cm": 0,
+  "resume_opt": "skip",
+  "step_size": 20,
+  "voxelsize": 1.0
+ },
+ "vc_gsfs_version": "dev"
+}
